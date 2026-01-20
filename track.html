@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Shipment | Al-Shaikh Cargo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-truck-fast"></i> Al-Shaikh Cargo
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="track.html" class="active">Track Shipment</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-primary">Login</a>
+                    <a href="signup.html" class="btn btn-secondary" style="border-color: #fff; color: #fff;">Sign Up</a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div style="background-color: var(--primary-color); padding: 60px 0; text-align: center; color: var(--text-white);">
+        <h1>Track Your Shipment</h1>
+        <p>Enter your tracking ID to get real-time status updates</p>
+    </div>
+
+    <section>
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <div class="search-bar">
+                    <input type="text" class="form-control" placeholder="Enter Tracking ID (e.g., ASC-123456)"
+                        id="trackingId">
+                    <button class="btn btn-primary"
+                        onclick="window.location.href='shipment-details.html'">Track</button>
+                </div>
+                <p style="margin-top: 15px; font-size: 0.9rem; color: #666;">Need help? Contact our support team.</p>
+            </div>
+
+            <!-- Result Placeholder / Marketing -->
+            <div class="contact-grid"
+                style="margin-top: 60px; max-width: 900px; margin-left: auto; margin-right: auto;">
+                <div class="service-card" style="text-align: left;">
+                    <i class="fas fa-map-marked-alt service-icon"></i>
+                    <h3>Real-Time Tracking</h3>
+                    <p>Stay updated with our GPS-enabled tracking system giving you location updates as they happen.</p>
+                </div>
+                <div class="service-card" style="text-align: left;">
+                    <i class="fas fa-history service-icon"></i>
+                    <h3>Shipment History</h3>
+                    <p>Log in to your account to view past shipment history and detailed reports.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Al-Shaikh Cargo</h3>
+                    <p>Your trusted partner in global logistics and supply chain management.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="explore.html">Services</a></li>
+                        <li><a href="track.html">Track Shipment</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Air Freight</a></li>
+                        <li><a href="#">Ocean Freight</a></li>
+                        <li><a href="#">Road Transport</a></li>
+                        <li><a href="#">Warehousing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"
+                                style="margin-right: 10px; color: var(--accent-color);"></i> 123 Logistics Way, Cargo
+                            City</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px; color: var(--accent-color);"></i> +1
+                            (555) 123-4567</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px; color: var(--accent-color);"></i>
+                            info@alshaikhcargo.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Al-Shaikh Cargo. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function () {
+            document.querySelector('.nav-links').style.display =
+                document.querySelector('.nav-links').style.display === 'flex' ? 'none' : 'flex';
+        });
+    </script>
+</body>
+
+</html>

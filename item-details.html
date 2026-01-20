@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Item Details | Al-Shaikh Cargo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-truck-fast"></i> Al-Shaikh Cargo
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="track.html" class="active">Track Shipment</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-primary">Login</a>
+                    <a href="signup.html" class="btn btn-secondary" style="border-color: #fff; color: #fff;">Sign Up</a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div style="background-color: var(--primary-color); padding: 40px 0; text-align: center; color: var(--text-white);">
+        <h1>Package Contents</h1>
+        <p>Details for Shipment ID: <span style="color: var(--accent-color);">ASC-123456</span></p>
+    </div>
+
+    <section>
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="item-list">
+                    <h3
+                        style="margin-bottom: 20px; border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; display: inline-block;">
+                        Item Information</h3>
+
+                    <div class="info-row">
+                        <span class="info-label">Item Name</span>
+                        <span>Industrial Components (Parts A-Z)</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Category</span>
+                        <span>Heavy Machinery / Electronics</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Quantity</span>
+                        <span>5 Units</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Total Weight</span>
+                        <span>1250 kg</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Dimensions</span>
+                        <span>200 x 150 x 150 cm (per unit)</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Handling Type</span>
+                        <span style="color: #d32f2f; font-weight: 600;"><i class="fas fa-exclamation-triangle"></i>
+                            Fragile, Keep Dry</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Declared Value</span>
+                        <span>$25,000.00</span>
+                    </div>
+
+                    <div style="margin-top: 30px; display: flex; gap: 15px; justify-content: flex-end;">
+                        <a href="shipment-details.html" class="btn btn-secondary">Back to Tracking</a>
+                        <a href="payment.html" class="btn btn-primary">Pay Shipping Fees</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Al-Shaikh Cargo</h3>
+                    <p>Your trusted partner in global logistics and supply chain management.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="explore.html">Services</a></li>
+                        <li><a href="track.html">Track Shipment</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Air Freight</a></li>
+                        <li><a href="#">Ocean Freight</a></li>
+                        <li><a href="#">Road Transport</a></li>
+                        <li><a href="#">Warehousing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"
+                                style="margin-right: 10px; color: var(--accent-color);"></i> 123 Logistics Way, Cargo
+                            City</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px; color: var(--accent-color);"></i> +1
+                            (555) 123-4567</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px; color: var(--accent-color);"></i>
+                            info@alshaikhcargo.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Al-Shaikh Cargo. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function () {
+            document.querySelector('.nav-links').style.display =
+                document.querySelector('.nav-links').style.display === 'flex' ? 'none' : 'flex';
+        });
+    </script>
+</body>
+
+</html>
